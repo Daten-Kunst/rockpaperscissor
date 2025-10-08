@@ -1,9 +1,9 @@
-✊ ##Rock Paper Scissors Game
+✊ # Rock Paper Scissors Game
 
 This Python script lets you play the classic Rock Paper Scissors game against the computer!
 It’s a fun, interactive console program that randomly selects the computer’s move and declares the winner after each round.
 
-📦 ##Features
+📦 ## Features
 
 Simple & Fun: Play as many rounds as you want directly from your terminal.
 
@@ -13,13 +13,13 @@ Instant Results: See who wins instantly — you, the computer, or if it’s a ti
 
 Replay Option: Keep playing until you decide to stop.
 
-📝 ##Requirements
+📝 ## Requirements
 
 Python 3.x
 
 No external libraries required (only uses the built-in random module).
 
-💾 ##Setup
+💾 ## Setup
 
 Clone this repository or copy the script file.
 
