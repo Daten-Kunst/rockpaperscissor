@@ -62,3 +62,6 @@ You win! 🎉
 
 After each round, you can type yes to play again or no to exit.
 
+Happy coding,
+Daten-Kunst
+
